@@ -1,0 +1,23 @@
+# Gradle / Android build artifacts
+.gradle/
+.kotlin/
+build/
+app/build/
+*/build/
+captures/
+.navigation/
+output.json
+
+# Local configuration & secrets
+local.properties
+*.jks
+*.keystore
+.env
+credentials.json
+
+# IDE files
+.idea/
+*.iml
+.DS_Store
+*.hprof
+*.log

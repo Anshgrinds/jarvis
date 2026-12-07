@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="accessibility_service_description">Jarvis UI Pilot inspects on-screen elements and executes automated taps, scrolls, navigation, and text input on your behalf.</string>
+    <string name="overlay_channel_name">Jarvis Overlay</string>
+    <string name="overlay_channel_desc">Floating status pill and emergency stop control during automated workflows</string>
+    <string name="wakeword_channel_name">Jarvis Always-Listening</string>
+    <string name="wakeword_channel_desc">Persistent microphone status for wake-word detection</string>
+    <string name="qs_tile_label">Jarvis Listen</string>
+</resources>
