@@ -2,6 +2,7 @@
 
 > **Native Android voice & autonomous agent assistant with on-device ONNX wake-word detection, hybrid offline/cloud LLM routing, Markdown skills, and Android Accessibility automation.**
 
+[![Android CI](https://github.com/Anshgrinds/jarvis/actions/workflows/android-ci.yml/badge.svg)](https://github.com/Anshgrinds/jarvis/actions/workflows/android-ci.yml)
 [![Platform: Android](https://img.shields.io/badge/Platform-Android%208.0%2B%20(API%2026%E2%80%9335)-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
 [![Language: Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose%20M3-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Inference: ONNX + MediaPipe](https://img.shields.io/badge/On--Device%20AI-ONNX%20Runtime%20%2B%20MediaPipe-005CED)](https://onnxruntime.ai/)
@@ -11,31 +12,7 @@
 
 ## Architecture Overview
 
-```text
-  [16 kHz Mono PCM Audio (80 ms chunks)]
-                  │
-                  ▼
-  ┌───────────────────────────────────────────────────────────┐
-  │ 3-Stage openWakeWord ONNX Pipeline (WakeWordDetector.kt)  │
-  │ melspectrogram.onnx ─► embedding_model.onnx ─► hey_jarvis │
-  └───────────────────────────────────────────────────────────┘
-                  │  "Hey Jarvis" detected (lock-screen aware)
-                  ▼
-  ┌───────────────────────────────────────────────────────────┐
-  │ AgentOrchestrator.kt (Hybrid Brain Router + PrivacyGuard) │
-  │  • Tier 1: LocalCommandEngine + MarkdownSkillStore (0 ms) │
-  │  • Tier 2: OnDeviceLlmEngine (MediaPipe Tasks GenAI)      │
-  │  • Tier 3: LlmAgentClient / WebAnswerEngine (Cloud + Web) │
-  └───────────────────────────────────────────────────────────┘
-                  │  Tool Calls & Step Traces
-                  ▼
-  ┌───────────────────────────────────────────────────────────┐
-  │ Execution & Safety Layer                                  │
-  │  • AgyAccessibilityService (UI inspection & actions)      │
-  │  • AppIntentExecutor (Intents, Calls, Alarms, Termux)     │
-  │  • FloatingOverlayService (Live step HUD + Emergency Stop)│
-  └───────────────────────────────────────────────────────────┘
-```
+![Jarvis On-Device ONNX Wake-Word and Hybrid Agent Architecture](docs/architecture.svg)
 
 ---
 

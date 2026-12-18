@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640" role="img" aria-label="Jarvis AgyDroid On-Device Android Voice and Autonomous Agent Architecture">
+  <defs>
+    <linearGradient id="jbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="jcyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="jviolet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="jemerald" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <marker id="jarr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+    <style>
+      .t { font: 700 25px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
+      .sub { font: 400 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
+      .sec { font: 700 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; letter-spacing: 1.1px; fill: #CBD5E1; }
+      .mono { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #E2E8F0; }
+      .body { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="640" rx="18" fill="url(#jbg)"/>
+  <rect x="1" y="1" width="1118" height="638" rx="17" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="36" y="30" width="6" height="44" rx="3" fill="url(#jcyan)"/>
+  <text x="54" y="53" class="t">Jarvis (AgyDroid)</text>
+  <text x="292" y="52" class="mono">Kotlin • Jetpack Compose M3 • Android API 26–35</text>
+  <text x="54" y="73" class="sub">On-Device ONNX Wake-Word Pipeline, 3-Tier Hybrid LLM Router &amp; Accessibility Automation</text>
+
+  <!-- Stage 1: Audio & 3-Stage ONNX Wake-Word -->
+  <rect x="36" y="100" width="1048" height="126" rx="12" fill="#0D1526" stroke="#06B6D4" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="36" y="100" width="1048" height="4" rx="2" fill="url(#jcyan)"/>
+  <text x="56" y="126" class="sec">1. CONTINUOUS ON-DEVICE WAKE-WORD PIPELINE (JarvisWakeWordService • 16 kHz PCM / 80 ms)</text>
+
+  <rect x="56" y="142" width="212" height="64" rx="8" fill="#111C33" stroke="#1E293B"/>
+  <text x="70" y="165" class="mono">AudioRecord Mic</text>
+  <text x="70" y="185" class="body">16 kHz mono PCM + RMS/dB</text>
+
+  <line x1="268" y1="174" x2="296" y2="174" stroke="#64748B" stroke-width="2" marker-end="url(#jarr)"/>
+
+  <rect x="300" y="142" width="234" height="64" rx="8" fill="#111C33" stroke="#1E293B"/>
+  <text x="314" y="165" class="mono">melspectrogram.onnx</text>
+  <text x="314" y="185" class="body">Stage 1: Spectral features</text>
+
+  <line x1="534" y1="174" x2="562" y2="174" stroke="#64748B" stroke-width="2" marker-end="url(#jarr)"/>
+
+  <rect x="566" y="142" width="234" height="64" rx="8" fill="#111C33" stroke="#1E293B"/>
+  <text x="580" y="165" class="mono">embedding_model.onnx</text>
+  <text x="580" y="185" class="body">Stage 2: Speech embeddings</text>
+
+  <line x1="800" y1="174" x2="828" y2="174" stroke="#64748B" stroke-width="2" marker-end="url(#jarr)"/>
+
+  <rect x="832" y="142" width="232" height="64" rx="8" fill="#111C33" stroke="#06B6D4" stroke-opacity="0.5"/>
+  <text x="846" y="165" class="mono">hey_jarvis_v0.1.onnx</text>
+  <text x="846" y="185" class="body">Stage 3: Lock-screen trigger</text>
+
+  <line x1="560" y1="226" x2="560" y2="256" stroke="#64748B" stroke-width="2" marker-end="url(#jarr)"/>
+
+  <!-- Stage 2: Hybrid Brain Router -->
+  <rect x="36" y="260" width="1048" height="162" rx="12" fill="#0D1526" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="36" y="260" width="1048" height="4" rx="2" fill="url(#jviolet)"/>
+  <text x="56" y="286" class="sec">2. HYBRID BRAIN ORCHESTRATOR (AgentOrchestrator • PrivacyGuard • SecureConfigStore)</text>
+
+  <rect x="56" y="302" width="322" height="100" rx="8" fill="#111C33" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="72" y="325" class="mono">Tier 1 — Instant Offline (0 ms)</text>
+  <text x="72" y="347" class="body">• LocalCommandEngine direct intents</text>
+  <text x="72" y="366" class="body">• MarkdownSkillStore (.md workflows)</text>
+  <text x="72" y="385" class="body">• Termux RUN_COMMAND &amp; IPC hooks</text>
+
+  <rect x="398" y="302" width="322" height="100" rx="8" fill="#111C33" stroke="#8B5CF6" stroke-opacity="0.45"/>
+  <text x="414" y="325" class="mono">Tier 2 — On-Device GenAI</text>
+  <text x="414" y="347" class="body">• OnDeviceLlmEngine (MediaPipe)</text>
+  <text x="414" y="366" class="body">• Zero-cloud local tool planning</text>
+  <text x="414" y="385" class="body">• Offline fallback &amp; private prompts</text>
+
+  <rect x="740" y="302" width="324" height="100" rx="8" fill="#111C33" stroke="#3B82F6" stroke-opacity="0.45"/>
+  <text x="756" y="325" class="mono">Tier 3 — Cloud LLM &amp; Web</text>
+  <text x="756" y="347" class="body">• LlmAgentClient &amp; WebAnswerEngine</text>
+  <text x="756" y="366" class="body">• PrivacyGuard PII/permission filter</text>
+  <text x="756" y="385" class="body">• EncryptedSharedPreferences keys</text>
+
+  <line x1="560" y1="422" x2="560" y2="452" stroke="#64748B" stroke-width="2" marker-end="url(#jarr)"/>
+
+  <!-- Stage 3: Execution & Safety Layer -->
+  <rect x="36" y="456" width="1048" height="148" rx="12" fill="#0D1526" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="36" y="456" width="1048" height="4" rx="2" fill="url(#jemerald)"/>
+  <text x="56" y="482" class="sec">3. EXECUTION, SAFETY HUD &amp; COMPANION APP ECOSYSTEM</text>
+
+  <rect x="56" y="498" width="240" height="86" rx="8" fill="#111C33" stroke="#1E293B"/>
+  <text x="70" y="520" class="mono">AgyAccessibilityService</text>
+  <text x="70" y="542" class="body">Live UI tree inspection,</text>
+  <text x="70" y="560" class="body">taps, typing &amp; navigation</text>
+
+  <rect x="312" y="498" width="240" height="86" rx="8" fill="#111C33" stroke="#1E293B"/>
+  <text x="326" y="520" class="mono">AppIntentExecutor</text>
+  <text x="326" y="542" class="body">App launches, alarms,</text>
+  <text x="326" y="560" class="body">calls, messages &amp; TTS</text>
+
+  <rect x="568" y="498" width="240" height="86" rx="8" fill="#111C33" stroke="#EF4444" stroke-opacity="0.5"/>
+  <text x="582" y="520" class="mono">FloatingOverlayService</text>
+  <text x="582" y="542" class="body">Real-time step HUD +</text>
+  <text x="582" y="560" class="body">always-on Emergency Stop</text>
+
+  <rect x="824" y="498" width="240" height="86" rx="8" fill="#111C33" stroke="#1E293B"/>
+  <text x="838" y="520" class="mono">Companion IPC Bridge</text>
+  <text x="838" y="542" class="body">KathfordNotifier &lt;10ms</text>
+  <text x="838" y="560" class="body">deadlines &amp; PDF briefings</text>
+</svg>
